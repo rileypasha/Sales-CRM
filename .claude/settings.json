@@ -1,1 +1,1 @@
-{"permissions":{"allow":["Artifact","ArtifactData"]}}
+{"permissions":{"allow":["Artifact","ArtifactData","Bash(node /home/user/Sales-CRM/tools/crm-headless/harness.js *)"]}}
